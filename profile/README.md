@@ -13,6 +13,8 @@ nac is being designed to do one job well:
 3. A **clock** runs.
 4. It is **closed with a record**.
 
+**Watch the films and read the stories on the website: https://nac-crm.github.io**
+
 ## Read a story
 
 Each story follows one request from start to finish. The people and organisations are made up.
